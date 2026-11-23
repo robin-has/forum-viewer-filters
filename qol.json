@@ -1,29 +1,33 @@
 {
-  "version": 4,
+  "version": 5,
   "categories": [
     {
       "id": "cafe-home",
+      "siteId": "naver-cafe",
       "label_en": "Cafe Home",
       "label_ko": "",
       "order": 10
     },
     {
       "id": "cafe-list",
+      "siteId": "naver-cafe",
       "label_en": "Cafe List",
       "label_ko": "",
       "order": 20
     },
     {
       "id": "app",
+      "siteId": "app",
       "label_en": "App",
       "label_ko": "",
       "order": 30
     },
     {
-  "id": "youtube",
-  "label_en": "YouTube",
-  "label_ko": "YouTube",
-  "order": 40
+      "id": "youtube",
+      "siteId": "youtube",
+      "label_en": "YouTube",
+      "label_ko": "YouTube",
+      "order": 40
     }
   ],
   "items": [
@@ -39,7 +43,7 @@
       "id": "cafe-home-tab-mynews-auto-expand",
       "categoryId": "cafe-home",
       "order": 20,
-      "label_en": "[Cafe Home] Auto-expand",
+      "label_en": "[Cafe Home] Auto-expand My News",
       "label_ko": "",
       "enabled": true
     },
