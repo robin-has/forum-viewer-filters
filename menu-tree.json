@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "nodes": [
     {
       "id": "arcalive-qol",
@@ -46,7 +46,7 @@
     {
       "id": "arcalive-block-management",
       "parentId": "arcalive",
-      "type": "accordion",
+      "type": "page",
       "order": 40,
       "labelKey": "menu.section.block_management",
       "siteId": "arcalive",
@@ -102,7 +102,7 @@
     {
       "id": "daum-cafe-block-management",
       "parentId": "daum-cafe",
-      "type": "accordion",
+      "type": "page",
       "order": 40,
       "labelKey": "menu.section.block_management",
       "siteId": "daum-cafe",
@@ -158,7 +158,7 @@
     {
       "id": "dcinside-block-management",
       "parentId": "dcinside",
-      "type": "accordion",
+      "type": "page",
       "order": 40,
       "labelKey": "menu.section.block_management",
       "siteId": "dcinside",
@@ -214,7 +214,7 @@
     {
       "id": "naver-cafe-block-management",
       "parentId": "naver-cafe",
-      "type": "accordion",
+      "type": "page",
       "order": 40,
       "labelKey": "menu.section.block_management",
       "siteId": "naver-cafe",
@@ -228,13 +228,26 @@
     {
       "id": "app-settings",
       "parentId": "root",
-      "type": "accordion",
+      "type": "page",
       "order": 10,
       "labelKey": "nav.app_settings",
       "siteId": null,
       "feature": "app-settings",
       "platforms": [
         "chromium",
+        "android"
+      ],
+      "visibility": "always"
+    },
+    {
+      "id": "app-navigation",
+      "parentId": "app-settings",
+      "type": "page",
+      "order": 10,
+      "labelKey": "nav.navigation",
+      "siteId": null,
+      "feature": "navigation",
+      "platforms": [
         "android"
       ],
       "visibility": "always"
@@ -367,7 +380,7 @@
     {
       "id": "youtube-block-management",
       "parentId": "youtube",
-      "type": "accordion",
+      "type": "page",
       "order": 40,
       "labelKey": "menu.section.block_management",
       "siteId": "youtube",
