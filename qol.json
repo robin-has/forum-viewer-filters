@@ -72,6 +72,14 @@
       "enabled": true
     },
     {
+      "id": "naver-auto-expand-comments",
+      "categoryId": "cafe-list",
+      "order": 30,
+      "label_en": "Auto Expand Comments",
+      "label_ko": "댓글 자동 펼치기",
+      "enabled": true
+    },
+    {
       "id": "cafe-list-hide-post",
       "categoryId": "cafe-list",
       "order": 40,
@@ -101,6 +109,14 @@
       "order": 10,
       "label_en": "[App] Reload Setting on Start\n(Does not change saved preference)",
       "label_ko": "",
+      "enabled": true
+    },
+    {
+      "id": "youtube-block-channels",
+      "categoryId": "youtube",
+      "order": 10,
+      "label_en": "Block YouTube Channels",
+      "label_ko": "YouTube 채널 차단",
       "enabled": true
     }
   ]
