@@ -25,7 +25,7 @@
         "naver-cafe"
       ],
       "selectors": [
-        "header > div[class*=\"_headerTab_\"] > ul > li:nth-child(2)"
+        "li:has(a[aria-label=\"이웃\"])"
       ],
       "networkRules": [],
       "defaultHidden": true
