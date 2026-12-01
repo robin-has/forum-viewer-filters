@@ -40,7 +40,7 @@
         "naver-cafe"
       ],
       "selectors": [
-        "'li:has(a[aria-label=\"채팅\"])'"
+        "li:has(a[aria-label=\"채팅\"])"
       ],
       "networkRules": [],
       "defaultHidden": true
