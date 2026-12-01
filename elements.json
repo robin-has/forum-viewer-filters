@@ -40,7 +40,7 @@
         "naver-cafe"
       ],
       "selectors": [
-        "header > div[class*=\"_headerTab_\"] > ul > li:nth-child(6)"
+        "'li:has(a[aria-label=\"채팅\"])'"
       ],
       "networkRules": [],
       "defaultHidden": true
