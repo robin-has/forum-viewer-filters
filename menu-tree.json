@@ -226,6 +226,20 @@
       "visibility": "supported"
     },
     {
+      "id": "naver-cafe-blocked-users",
+      "parentId": "naver-cafe-block-management",
+      "type": "page",
+      "order": 10,
+      "labelKey": "naver.blocked_users",
+      "siteId": "naver-cafe",
+      "feature": null,
+      "platforms": [
+        "chromium",
+        "android"
+      ],
+      "visibility": "always"
+    },
+    {
       "id": "app-settings",
       "parentId": "root",
       "type": "page",
