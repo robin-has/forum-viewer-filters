@@ -126,6 +126,14 @@
       "label_en": "Block Cafe Users",
       "label_ko": "카페 사용자 차단",
       "enabled": true
+    },
+    {
+      "id": "naver-auto-hide-read-posts",
+      "categoryId": "cafe-list",
+      "order": 80,
+      "label_en": "Auto-Hide Read Posts",
+      "label_ko": "읽은 게시글 자동 숨기기",
+      "enabled": true
     }
   ]
 }
