@@ -171,13 +171,28 @@
       "id": "cafe-app-banner",
       "categoryId": "general",
       "order": 110,
-      "label_en": "Cafe App Install Banner",
-      "label_ko": "카페 앱 설치 배너",
+      "label_en": "Common - Cafe App Install Banner",
+      "label_ko": "공통 - 카페앱 설치 배너",
       "sites": [
         "naver-cafe"
       ],
       "selectors": [
         "[class*=\"_cafeAppBanner_\"]"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "naver-common-cafe-footer",
+      "categoryId": "general",
+      "order": 120,
+      "label_en": "Common - Cafe Footer",
+      "label_ko": "공통 - 카페 바닥글",
+      "sites": [
+        "naver-cafe"
+      ],
+      "selectors": [
+        "footer"
       ],
       "networkRules": [],
       "defaultHidden": true
