@@ -1,1 +1,1 @@
-#ct:has[role="main"] > section > div[class*="_tabMenu_"]
+#ct:has[role="main"]
