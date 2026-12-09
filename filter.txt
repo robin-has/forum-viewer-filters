@@ -1,1 +1,1 @@
-##section[data-home-fixed-content="promotion-banner"]
+##section[data-home-fixed-content="joinable-cafe"]
