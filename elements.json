@@ -19,8 +19,8 @@
       "id": "cafe-home-tab-neighbor",
       "categoryId": "general",
       "order": 10,
-      "label_en": "Cafe Home Tab - Neighbor",
-      "label_ko": "카페 홈 탭 - 이웃",
+      "label_en": "Cafe Home - Neighbor Tab",
+      "label_ko": "카페 홈 - 이웃 탭",
       "sites": [
         "naver-cafe"
       ],
@@ -34,8 +34,8 @@
       "id": "cafe-home-tab-chatting",
       "categoryId": "general",
       "order": 20,
-      "label_en": "Cafe Home Tab - Chatting",
-      "label_ko": "카페 홈 탭 - 채팅",
+      "label_en": "Cafe Home - Chatting Tab",
+      "label_ko": "카페 홈 - 채팅 탭",
       "sites": [
         "naver-cafe"
       ],
@@ -46,32 +46,48 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-sticky-notice",
-      "categoryId": "general",
-      "order": 30,
-      "label_en": "Cafe Sticky Notice",
-      "label_ko": "카페 고정 공지",
-      "sites": [
-        "naver-cafe"
-      ],
-      "selectors": [
-        ".NoticeArea"
-      ],
-      "networkRules": [],
-      "defaultHidden": true
-    },
-    {
       "id": "cafe-home-flea",
       "categoryId": "general",
-      "order": 40,
-      "label_en": "Cafe Home Flea Market",
-      "label_ko": "카페 홈 플리마켓",
+      "order": 30,
+      "label_en": "Cafe Home - Flea Market",
+      "label_ko": "카페 홈 - 플리마켓",
       "sites": [
         "naver-cafe"
       ],
       "selectors": [
         "a[aria-label=\"N플리마켓\"]",
         "a[data-nlog-area=\"gnb.goto_nflea\"]"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "cafe-home-create-cafe",
+      "categoryId": "general",
+      "order": 40,
+      "label_en": "Cafe Home - Create Cafe",
+      "label_ko": "카페 홈 - 카페 만들기",
+      "sites": [
+        "naver-cafe"
+      ],
+      "selectors": [
+        "a[aria-label=\"카페 만들기\"]",
+        "a[data-nlog-area=\"gnb.create_cafe\"]"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "cafe-sticky-notice",
+      "categoryId": "general",
+      "order": 50,
+      "label_en": "Cafe - Sticky Notice",
+      "label_ko": "카페 - 고정 공지",
+      "sites": [
+        "naver-cafe"
+      ],
+      "selectors": [
+        ".NoticeArea"
       ],
       "networkRules": [],
       "defaultHidden": true
