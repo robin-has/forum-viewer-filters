@@ -168,6 +168,21 @@
       "defaultHidden": true
     },
     {
+      "id": "cafe-app-banner",
+      "categoryId": "general",
+      "order": 110,
+      "label_en": "Cafe App Install Banner",
+      "label_ko": "카페 앱 설치 배너",
+      "sites": [
+        "naver-cafe"
+      ],
+      "selectors": [
+        "[class*=\"_cafeAppBanner_\"]"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
       "id": "naver-base-filter",
       "categoryId": "ad",
       "order": 10,
