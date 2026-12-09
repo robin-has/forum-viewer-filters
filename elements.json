@@ -31,9 +31,39 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-home-tab-chatting",
+      "id": "cafe-home-tab-cafe-hots-live",
       "categoryId": "general",
       "order": 20,
+      "label_en": "[Cafe Home] Cafe Hots Tab - Live HOT",
+      "label_ko": "[카페 홈] 인기글 탭 - 실시간 HOT",
+      "sites": [
+        "naver-cafe"
+      ],
+      "selectors": [
+        "#ct[role=\"main\"] > section > div[class*=\"_tabMenu_\"] >* li[class*=\"_tabItem_\"]:nth-child(1):has(button[role=\"tab\"])"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "cafe-home-tab-cafe-hots-weekly",
+      "categoryId": "general",
+      "order": 30,
+      "label_en": "[Cafe Home] Cafe Hots Tab - Weekly TOP",
+      "label_ko": "[카페 홈] 인기글 탭 - 주간 TOP",
+      "sites": [
+        "naver-cafe"
+      ],
+      "selectors": [
+        "#ct[role=\"main\"] > section > div[class*=\"_tabMenu_\"] >* li[class*=\"_tabItem_\"]:nth-child(2):has(button[role=\"tab\"])"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "cafe-home-tab-chatting",
+      "categoryId": "general",
+      "order": 40,
       "label_en": "[Cafe Home] Chatting Tab",
       "label_ko": "[카페 홈] 채팅 탭",
       "sites": [
@@ -48,7 +78,7 @@
     {
       "id": "cafe-home-flea",
       "categoryId": "general",
-      "order": 30,
+      "order": 50,
       "label_en": "[Cafe Home] Flea Market",
       "label_ko": "[카페 홈] 플리마켓",
       "sites": [
@@ -64,7 +94,7 @@
     {
       "id": "cafe-home-create-cafe",
       "categoryId": "general",
-      "order": 40,
+      "order": 60,
       "label_en": "[Cafe Home] Create Cafe",
       "label_ko": "[카페 홈] 카페 만들기",
       "sites": [
@@ -80,9 +110,9 @@
     {
       "id": "cafe-home-neighbor-news",
       "categoryId": "general",
-      "order": 50,
-      "label_en": "[Cafe Home] Neighbor News",
-      "label_ko": "[카페 홈] 이웃 소식",
+      "order": 70,
+      "label_en": "[Cafe Home] Feed - Neighbor News",
+      "label_ko": "[카페 홈] 피드 - 이웃 소식",
       "sites": [
         "naver-cafe"
       ],
@@ -95,7 +125,7 @@
     {
       "id": "cafe-home-feed-hot",
       "categoryId": "general",
-      "order": 60,
+      "order": 80,
       "label_en": "[Cafe Home] Feed - Hot Post",
       "label_ko": "[카페 홈] 피드 - 인기글",
       "sites": [
@@ -110,7 +140,7 @@
     {
       "id": "cafe-home-feed-promotion-banner",
       "categoryId": "general",
-      "order": 70,
+      "order": 90,
       "label_en": "[Cafe Home] Feed - Promotion Banner",
       "label_ko": "[카페 홈] 피드 - 프로모션",
       "sites": [
@@ -125,7 +155,7 @@
     {
       "id": "cafe-home-feed-joinable-cafe",
       "categoryId": "general",
-      "order": 80,
+      "order": 100,
       "label_en": "[Cafe Home] Feed - Cafe Recommendation",
       "label_ko": "[카페 홈] 피드 - 카페 추천",
       "sites": [
@@ -140,7 +170,7 @@
     {
       "id": "cafe-home-feed-cafe-recommendation",
       "categoryId": "general",
-      "order": 90,
+      "order": 110,
       "label_en": "[Cafe Home] Feed - Top Cafe",
       "label_ko": "[카페 홈] 피드 - 주제별 인기 카페",
       "sites": [
@@ -155,7 +185,7 @@
     {
       "id": "cafe-sticky-notice",
       "categoryId": "general",
-      "order": 100,
+      "order": 120,
       "label_en": "[Cafe] Sticky Notice",
       "label_ko": "[카페] 고정 공지",
       "sites": [
@@ -170,7 +200,7 @@
     {
       "id": "cafe-app-banner",
       "categoryId": "general",
-      "order": 110,
+      "order": 130,
       "label_en": "[Common] Cafe App Install Banner",
       "label_ko": "[공통] 카페앱 설치 배너",
       "sites": [
@@ -185,7 +215,7 @@
     {
       "id": "naver-common-cafe-footer",
       "categoryId": "general",
-      "order": 120,
+      "order": 140,
       "label_en": "[Common] Cafe Footer",
       "label_ko": "[공통] 카페 바닥글",
       "sites": [
