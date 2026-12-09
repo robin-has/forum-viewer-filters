@@ -1,1 +1,1 @@
-#ct:has[role="main"] > section > div[class*="_tabMenu_"] >* li:nth-child(1)
+#ct:has[role="main"] > section > div[class*="_tabMenu_"]
