@@ -1,2 +1,0 @@
-
-###ct[role="main"] > section > div[class*="_tabMenu_"] >* li[class*="_tabItem_"]:nth-child(2):has(button[role="tab"])
