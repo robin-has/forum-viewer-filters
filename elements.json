@@ -238,7 +238,9 @@
         "naver-cafe"
       ],
       "selectors": [
-        "[aria-label=\"광고\"]"
+        "[aria-label=\"광고\"]",
+        ".ArticleSectionLoggerBannerTypeAdvert",
+        ".postend-feed-ad"
       ],
       "networkRules": [
         "||nam.veta.naver.com/gfp/v1",
