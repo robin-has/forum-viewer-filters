@@ -207,7 +207,8 @@
         "naver-cafe"
       ],
       "selectors": [
-        "[class*=\"_cafeAppBanner_\"]"
+        "[class*=\"_cafeAppBanner_\"]",
+        ".ArticleSectionLoggerCafeAppBanner"
       ],
       "networkRules": [],
       "defaultHidden": true
