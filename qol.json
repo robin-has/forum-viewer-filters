@@ -5,14 +5,14 @@
       "id": "cafe-home",
       "siteId": "naver-cafe",
       "label_en": "Cafe Home",
-      "label_ko": "",
+      "label_ko": "카페 홈",
       "order": 10
     },
     {
       "id": "cafe-list",
       "siteId": "naver-cafe",
       "label_en": "Cafe List",
-      "label_ko": "",
+      "label_ko": "카페 글 목록",
       "order": 20
     },
     {
@@ -36,7 +36,7 @@
       "categoryId": "cafe-home",
       "order": 10,
       "label_en": "[Cafe Home] Auto-expand",
-      "label_ko": "",
+      "label_ko": "[카페 홈] 최근글 더보기 - 자동 펼치기",
       "enabled": true
     },
     {
@@ -44,7 +44,7 @@
       "categoryId": "cafe-home",
       "order": 20,
       "label_en": "[Cafe Home] Auto-expand My News",
-      "label_ko": "",
+      "label_ko": "[카페 홈] 내소식 탭 - 자동 펼치기",
       "enabled": true
     },
     {
@@ -52,7 +52,7 @@
       "categoryId": "cafe-home",
       "order": 30,
       "label_en": "[Cafe Home] Auto-select My Cafe in Hot Tab",
-      "label_ko": "",
+      "label_ko": "[카페 홈] 인기글 탭 - 내카페 인기글 자동 선택",
       "enabled": true
     },
     {
@@ -104,22 +104,6 @@
       "enabled": true
     },
     {
-      "id": "reload-setting-on-start",
-      "categoryId": "app",
-      "order": 10,
-      "label_en": "[App] Reload Setting on Start\n(Does not change saved preference)",
-      "label_ko": "",
-      "enabled": true
-    },
-    {
-      "id": "youtube-block-channels",
-      "categoryId": "youtube",
-      "order": 10,
-      "label_en": "Block YouTube Channels",
-      "label_ko": "YouTube 채널 차단",
-      "enabled": true
-    },
-    {
       "id": "naver-block-users",
       "categoryId": "cafe-list",
       "order": 70,
@@ -133,6 +117,22 @@
       "order": 80,
       "label_en": "Auto-Hide Read Posts",
       "label_ko": "읽은 게시글 자동 숨기기",
+      "enabled": true
+    },
+    {
+      "id": "reload-setting-on-start",
+      "categoryId": "app",
+      "order": 10,
+      "label_en": "[App] Reload Setting on Start\n(Does not change saved preference)",
+      "label_ko": "",
+      "enabled": true
+    },
+    {
+      "id": "youtube-block-channels",
+      "categoryId": "youtube",
+      "order": 10,
+      "label_en": "Block YouTube Channels",
+      "label_ko": "YouTube 채널 차단",
       "enabled": true
     }
   ]
