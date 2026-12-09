@@ -1,1 +1,1 @@
-#ct[role="main"] > section
+#ct[role="main"]
