@@ -126,7 +126,7 @@
       "id": "cafe-home-feed-joinable-cafe",
       "categoryId": "general",
       "order": 80,
-      "label_en": "Cafe Home Feed - Joinable Cafe",
+      "label_en": "Cafe Home Feed - Cafe Recommendation",
       "label_ko": "카페 홈 피드 - 카페 추천",
       "sites": [
         "naver-cafe"
@@ -138,9 +138,24 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-sticky-notice",
+      "id": "cafe-home-feed-cafe-recommendation",
       "categoryId": "general",
       "order": 90,
+      "label_en": "Cafe Home Feed - Top Cafe",
+      "label_ko": "카페 홈 피드 - 주제별 인기 카페",
+      "sites": [
+        "naver-cafe"
+      ],
+      "selectors": [
+        "[data-home-fixed-content=\"cafe-recommendation\"]"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "cafe-sticky-notice",
+      "categoryId": "general",
+      "order": 100,
       "label_en": "Cafe - Sticky Notice",
       "label_ko": "카페 - 고정 공지",
       "sites": [
