@@ -93,9 +93,24 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-sticky-notice",
+      "id": "cafe-home-feed-hot",
       "categoryId": "general",
       "order": 60,
+      "label_en": "Cafe Home - Hot Post",
+      "label_ko": "카페 홈 - 인기글",
+      "sites": [
+        "naver-cafe"
+      ],
+      "selectors": [
+        "section[data-testid=\"home-feed-card\"]"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "cafe-sticky-notice",
+      "categoryId": "general",
+      "order": 70,
       "label_en": "Cafe - Sticky Notice",
       "label_ko": "카페 - 고정 공지",
       "sites": [
@@ -116,7 +131,9 @@
       "sites": [
         "naver-cafe"
       ],
-      "selectors": [],
+      "selectors": [
+        "[aria-label=\"광고\"]"
+      ],
       "networkRules": [
         "||nam.veta.naver.com/gfp/v1",
         "||camp-api.naver.com/v1/pick?unit=M_CAFE_POSTEND_FEED",
@@ -134,11 +151,11 @@
         "naver-cafe"
       ],
       "selectors": [
-        "div[id=\"section_home_smart_channel\"]",
-        "div[class*=\"_advertSlot_\"]",
-        "div[data-section-home-top-advert=\"true\"]",
-        "div[data-nlog-area=\"ad.mw_cafe_top_home.item\"]",
-        "div[data-nlog-params*=\"ad_provider_group_cd\"]"
+        "[id=\"section_home_smart_channel\"]",
+        "[class*=\"_advertSlot_\"]",
+        "[data-section-home-top-advert=\"true\"]",
+        "[data-nlog-area=\"ad.mw_cafe_top_home.item\"]",
+        "[data-nlog-params*=\"ad_provider_group_cd\"]"
       ],
       "networkRules": [],
       "defaultHidden": true
@@ -153,11 +170,11 @@
         "naver-cafe"
       ],
       "selectors": [
-        "div[id=\"cafe_main_profit_share\"]",
-        "div[class*=\"adtype_smart\"]",
-        "div[data-section-home-top-advert=\"true\"]",
-        "div[data-nlog-area=\"ad.mw_cafe_article_list_rs.item\"]",
-        "div[data-nlog-params*=\"ad_provider_group_cd\"]"
+        "[id=\"cafe_main_profit_share\"]",
+        "[class*=\"adtype_smart\"]",
+        "[data-section-home-top-advert=\"true\"]",
+        "[data-nlog-area=\"ad.mw_cafe_article_list_rs.item\"]",
+        "[data-nlog-params*=\"ad_provider_group_cd\"]"
       ],
       "networkRules": [],
       "defaultHidden": true
