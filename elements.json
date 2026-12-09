@@ -3,8 +3,8 @@
   "categories": [
     {
       "id": "general",
-      "label_en": "Naver - Simple View",
-      "label_ko": "네이버 - 간편하게 보기",
+      "label_en": "Simple View",
+      "label_ko": "간편하게 보기",
       "order": 10
     },
     {
@@ -96,8 +96,8 @@
       "id": "cafe-home-feed-hot",
       "categoryId": "general",
       "order": 60,
-      "label_en": "Cafe Home - Hot Post",
-      "label_ko": "카페 홈 - 인기글",
+      "label_en": "Cafe Home Feed - Hot Post",
+      "label_ko": "카페 홈 피드 - 인기글",
       "sites": [
         "naver-cafe"
       ],
@@ -108,9 +108,24 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-sticky-notice",
+      "id": "cafe-home-feed-promotion-banner",
       "categoryId": "general",
       "order": 70,
+      "label_en": "Cafe Home Feed - Promotion Banner",
+      "label_ko": "카페 홈 피드 - 프로모션",
+      "sites": [
+        "naver-cafe"
+      ],
+      "selectors": [
+        "[data-home-fixed-content=\"promotion-banner\"]"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "cafe-sticky-notice",
+      "categoryId": "general",
+      "order": 80,
       "label_en": "Cafe - Sticky Notice",
       "label_ko": "카페 - 고정 공지",
       "sites": [
@@ -145,8 +160,8 @@
       "id": "cafe-home-mobile-banner",
       "categoryId": "ad",
       "order": 20,
-      "label_en": "Cafe Home Mobile Banner",
-      "label_ko": "카페 홈 모바일 배너",
+      "label_en": "Cafe Home - Mobile Banner",
+      "label_ko": "카페 홈 - 모바일 배너",
       "sites": [
         "naver-cafe"
       ],
@@ -164,8 +179,8 @@
       "id": "cafe-article-list-mobile-banner",
       "categoryId": "ad",
       "order": 30,
-      "label_en": "Cafe Article List Mobile Banner",
-      "label_ko": "카페 글 목록 모바일 배너",
+      "label_en": "Cafe - Article List Mobile Banner",
+      "label_ko": "카페 - 글 목록 모바일 배너",
       "sites": [
         "naver-cafe"
       ],
@@ -183,8 +198,8 @@
       "id": "cafe-carticle-list-ad",
       "categoryId": "ad",
       "order": 40,
-      "label_en": "Cafe Article List Ad",
-      "label_ko": "카페 글 목록 내 광고",
+      "label_en": "Cafe - Article List Ad",
+      "label_ko": "카페 - 글 목록 내 광고",
       "sites": [
         "naver-cafe"
       ],
