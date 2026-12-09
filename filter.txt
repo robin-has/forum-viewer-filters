@@ -1,1 +1,1 @@
-[data-testid="home-feed-card"
+[data-testid="home-feed-card"]
