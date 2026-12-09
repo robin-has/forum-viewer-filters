@@ -3,8 +3,8 @@
   "categories": [
     {
       "id": "general",
-      "label_en": "간편하게 보기",
-      "label_ko": "",
+      "label_en": "Naver - Simple View",
+      "label_ko": "네이버 - 간편하게 보기",
       "order": 10
     },
     {
@@ -78,9 +78,24 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-sticky-notice",
+      "id": "cafe-home-neighbor-news",
       "categoryId": "general",
       "order": 50,
+      "label_en": "Cafe Home - Neighbor News",
+      "label_ko": "카페 홈 - 이웃 소식",
+      "sites": [
+        "naver-cafe"
+      ],
+      "selectors": [
+        "section[data-neighbor-news=\"true\"]"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "cafe-sticky-notice",
+      "categoryId": "general",
+      "order": 60,
       "label_en": "Cafe - Sticky Notice",
       "label_ko": "카페 - 고정 공지",
       "sites": [
