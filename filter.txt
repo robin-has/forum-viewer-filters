@@ -1,2 +1,2 @@
 ###ct[role="main"] > section > div[class*="_tabMenu_"] >* li:nth-child(1):has(button[role="tab"])
-###ct[role="main"] > section > div[class*="_tabMenu_"] >* li:nth-child(2)
+###ct[role="main"] > section > div[class*="_tabMenu_"] >* li:nth-child(2):has(button[role="tab"])
