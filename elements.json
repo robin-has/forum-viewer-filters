@@ -19,8 +19,8 @@
       "id": "cafe-home-tab-neighbor",
       "categoryId": "general",
       "order": 10,
-      "label_en": "Cafe Home - Neighbor Tab",
-      "label_ko": "카페 홈 - 이웃 탭",
+      "label_en": "[Cafe Home] Neighbor Tab",
+      "label_ko": "[카페 홈] 이웃 탭",
       "sites": [
         "naver-cafe"
       ],
@@ -34,8 +34,8 @@
       "id": "cafe-home-tab-chatting",
       "categoryId": "general",
       "order": 20,
-      "label_en": "Cafe Home - Chatting Tab",
-      "label_ko": "카페 홈 - 채팅 탭",
+      "label_en": "[Cafe Home] Chatting Tab",
+      "label_ko": "[카페 홈] 채팅 탭",
       "sites": [
         "naver-cafe"
       ],
@@ -49,8 +49,8 @@
       "id": "cafe-home-flea",
       "categoryId": "general",
       "order": 30,
-      "label_en": "Cafe Home - Flea Market",
-      "label_ko": "카페 홈 - 플리마켓",
+      "label_en": "[Cafe Home] Flea Market",
+      "label_ko": "[카페 홈] 플리마켓",
       "sites": [
         "naver-cafe"
       ],
@@ -65,8 +65,8 @@
       "id": "cafe-home-create-cafe",
       "categoryId": "general",
       "order": 40,
-      "label_en": "Cafe Home - Create Cafe",
-      "label_ko": "카페 홈 - 카페 만들기",
+      "label_en": "[Cafe Home] Create Cafe",
+      "label_ko": "[카페 홈] 카페 만들기",
       "sites": [
         "naver-cafe"
       ],
@@ -81,8 +81,8 @@
       "id": "cafe-home-neighbor-news",
       "categoryId": "general",
       "order": 50,
-      "label_en": "Cafe Home - Neighbor News",
-      "label_ko": "카페 홈 - 이웃 소식",
+      "label_en": "[Cafe Home] Neighbor News",
+      "label_ko": "[카페 홈] 이웃 소식",
       "sites": [
         "naver-cafe"
       ],
@@ -96,8 +96,8 @@
       "id": "cafe-home-feed-hot",
       "categoryId": "general",
       "order": 60,
-      "label_en": "Cafe Home Feed - Hot Post",
-      "label_ko": "카페 홈 피드 - 인기글",
+      "label_en": "[Cafe Home] Feed - Hot Post",
+      "label_ko": "[카페 홈] 피드 - 인기글",
       "sites": [
         "naver-cafe"
       ],
@@ -111,8 +111,8 @@
       "id": "cafe-home-feed-promotion-banner",
       "categoryId": "general",
       "order": 70,
-      "label_en": "Cafe Home Feed - Promotion Banner",
-      "label_ko": "카페 홈 피드 - 프로모션",
+      "label_en": "[Cafe Home] Feed - Promotion Banner",
+      "label_ko": "[카페 홈] 피드 - 프로모션",
       "sites": [
         "naver-cafe"
       ],
@@ -126,8 +126,8 @@
       "id": "cafe-home-feed-joinable-cafe",
       "categoryId": "general",
       "order": 80,
-      "label_en": "Cafe Home Feed - Cafe Recommendation",
-      "label_ko": "카페 홈 피드 - 카페 추천",
+      "label_en": "[Cafe Home] Feed - Cafe Recommendation",
+      "label_ko": "[카페 홈] 피드 - 카페 추천",
       "sites": [
         "naver-cafe"
       ],
@@ -141,8 +141,8 @@
       "id": "cafe-home-feed-cafe-recommendation",
       "categoryId": "general",
       "order": 90,
-      "label_en": "Cafe Home Feed - Top Cafe",
-      "label_ko": "카페 홈 피드 - 주제별 인기 카페",
+      "label_en": "[Cafe Home] Feed - Top Cafe",
+      "label_ko": "[카페 홈] 피드 - 주제별 인기 카페",
       "sites": [
         "naver-cafe"
       ],
@@ -156,8 +156,8 @@
       "id": "cafe-sticky-notice",
       "categoryId": "general",
       "order": 100,
-      "label_en": "Cafe - Sticky Notice",
-      "label_ko": "카페 - 고정 공지",
+      "label_en": "[Cafe] Sticky Notice",
+      "label_ko": "[카페] 고정 공지",
       "sites": [
         "naver-cafe"
       ],
@@ -171,8 +171,8 @@
       "id": "cafe-app-banner",
       "categoryId": "general",
       "order": 110,
-      "label_en": "Common - Cafe App Install Banner",
-      "label_ko": "공통 - 카페앱 설치 배너",
+      "label_en": "[Common] Cafe App Install Banner",
+      "label_ko": "[공통] 카페앱 설치 배너",
       "sites": [
         "naver-cafe"
       ],
@@ -186,8 +186,8 @@
       "id": "naver-common-cafe-footer",
       "categoryId": "general",
       "order": 120,
-      "label_en": "Common - Cafe Footer",
-      "label_ko": "공통 - 카페 바닥글",
+      "label_en": "[Common] Cafe Footer",
+      "label_ko": "[공통] 카페 바닥글",
       "sites": [
         "naver-cafe"
       ],
@@ -220,8 +220,8 @@
       "id": "cafe-home-mobile-banner",
       "categoryId": "ad",
       "order": 20,
-      "label_en": "Cafe Home - Mobile Banner",
-      "label_ko": "카페 홈 - 모바일 배너",
+      "label_en": "[Cafe Home] Mobile Banner",
+      "label_ko": "[카페 홈] 모바일 배너",
       "sites": [
         "naver-cafe"
       ],
@@ -239,8 +239,8 @@
       "id": "cafe-article-list-mobile-banner",
       "categoryId": "ad",
       "order": 30,
-      "label_en": "Cafe - Article List Mobile Banner",
-      "label_ko": "카페 - 글 목록 모바일 배너",
+      "label_en": "[Cafe] Article List - Mobile Banner",
+      "label_ko": "[카페] 글 목록 - 모바일 배너",
       "sites": [
         "naver-cafe"
       ],
@@ -258,8 +258,8 @@
       "id": "cafe-carticle-list-ad",
       "categoryId": "ad",
       "order": 40,
-      "label_en": "Cafe - Article List Ad",
-      "label_ko": "카페 - 글 목록 내 광고",
+      "label_en": "[Cafe] Article List - Ad",
+      "label_ko": "[카페] 글 목록 - 광고",
       "sites": [
         "naver-cafe"
       ],
