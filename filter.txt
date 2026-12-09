@@ -1,1 +1,0 @@
-##section[data-home-fixed-content="joinable-cafe"]
