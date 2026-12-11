@@ -95,6 +95,9 @@
   [class*="_cafeList_"] picture[class*="_thumbnail_"] {
   color-scheme: only light !important;
 }
+.ThumbBox picture.DefaultImage {
+  color-scheme: only light !important;
+}
 :root[data-forum-viewer-naver-frontend="cafe-mobile"][data-forum-viewer-theme="dark"],
 :root[data-forum-viewer-naver-frontend="cafe-mobile"][data-forum-viewer-theme="dark"] body,
 :root[data-forum-viewer-naver-frontend="cafe-mobile"][data-forum-viewer-theme="dark"] #root {
