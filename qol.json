@@ -196,6 +196,14 @@
       "label_en": "Hidden Post expires after",
       "label_ko": "",
       "enabled": true
+    },
+    {
+      "id": "dcinside-list-auto-expand",
+      "categoryId": "dcinside-list",
+      "order": 50,
+      "label_en": "Auto Expand Posts",
+      "label_ko": "게시글 자동 펼치기",
+      "enabled": true
     }
   ]
 }
