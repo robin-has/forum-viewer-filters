@@ -16,6 +16,13 @@
       "order": 20
     },
     {
+      "id": "cafe-article",
+      "siteId": "naver-cafe",
+      "label_en": "Cafe Article",
+      "label_ko": "카페 게시글",
+      "order": 25
+    },
+    {
       "id": "app",
       "siteId": "app",
       "label_en": "App",
@@ -53,6 +60,14 @@
       "order": 30,
       "label_en": "[Cafe Home] Auto-select My Cafe in Hot Tab",
       "label_ko": "[카페 홈] 인기글 탭 - 내카페 인기글 자동 선택",
+      "enabled": true
+    },
+    {
+      "id": "naver-home-joined-cafes-only",
+      "categoryId": "cafe-home",
+      "order": 40,
+      "label_en": "Joined Cafes Only",
+      "label_ko": "가입한 카페 글만 보기",
       "enabled": true
     },
     {
@@ -117,6 +132,14 @@
       "order": 80,
       "label_en": "Auto-Hide Read Posts",
       "label_ko": "읽은 게시글 자동 숨기기",
+      "enabled": true
+    },
+    {
+      "id": "naver-article-current-cafe-recommendations-only",
+      "categoryId": "cafe-article",
+      "order": 10,
+      "label_en": "Current Cafe Recommendations Only",
+      "label_ko": "현재 카페 추천글만 보기",
       "enabled": true
     },
     {
