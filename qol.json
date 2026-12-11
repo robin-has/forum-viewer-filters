@@ -35,6 +35,13 @@
       "label_en": "YouTube",
       "label_ko": "YouTube",
       "order": 40
+    },
+    {
+      "id": "dcinside-list",
+      "siteId": "dcinside",
+      "label_en": "DCinside List",
+      "label_ko": "디시인사이드 글 목록",
+      "order": 50
     }
   ],
   "items": [
@@ -156,6 +163,38 @@
       "order": 10,
       "label_en": "Block YouTube Channels",
       "label_ko": "YouTube 채널 차단",
+      "enabled": true
+    },
+    {
+      "id": "dcinside-list-swipe-to-hide",
+      "categoryId": "dcinside-list",
+      "order": 10,
+      "label_en": "Swipe-to-Hide Post",
+      "label_ko": "",
+      "enabled": true
+    },
+    {
+      "id": "dcinside-list-hide-post",
+      "categoryId": "dcinside-list",
+      "order": 20,
+      "label_en": "Hide Post",
+      "label_ko": "",
+      "enabled": true
+    },
+    {
+      "id": "dcinside-list-unhide-post",
+      "categoryId": "dcinside-list",
+      "order": 30,
+      "label_en": "Unhide Post when reply count changes",
+      "label_ko": "",
+      "enabled": true
+    },
+    {
+      "id": "dcinside-list-hide-post-expire",
+      "categoryId": "dcinside-list",
+      "order": 40,
+      "label_en": "Hidden Post expires after",
+      "label_ko": "",
       "enabled": true
     }
   ]
