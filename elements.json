@@ -1,14 +1,25 @@
 {
-  "version": 5,
+  "version": 6,
+  "siteOrder": [
+    "naver-cafe",
+    "dcinside",
+    "daum-cafe",
+    "arcalive",
+    "youtube"
+  ],
   "categories": [
     {
       "id": "general",
+      "siteId": "naver-cafe",
+      "division": "general",
       "label_en": "Simple View",
       "label_ko": "간편하게 보기",
       "order": 10
     },
     {
       "id": "ad",
+      "siteId": "naver-cafe",
+      "division": "ad",
       "label_en": "광고 숨기기",
       "label_ko": "",
       "order": 20
@@ -21,9 +32,6 @@
       "order": 10,
       "label_en": "[Cafe Home] Neighbor Tab",
       "label_ko": "[카페 홈] 이웃 탭",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "li:has(a[aria-label=\"이웃\"])"
       ],
@@ -36,9 +44,6 @@
       "order": 20,
       "label_en": "[Cafe Home] Neighbor Tab - Write",
       "label_ko": "[카페 홈] 이웃 탭 - 글쓰기",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "a[class=\"HeaderIcon appbar__local_write\"]",
         "a[data-nlog-area=\"header.region_content_write\"]"
@@ -52,9 +57,6 @@
       "order": 30,
       "label_en": "[Cafe Home] Cafe Hots Tab - Live HOT",
       "label_ko": "[카페 홈] 인기글 탭 - 실시간 HOT",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "#ct[role=\"main\"] > section > div[class*=\"_tabMenu_\"] >* li[class*=\"_tabItem_\"]:nth-child(1):has(button[role=\"tab\"])"
       ],
@@ -67,9 +69,6 @@
       "order": 40,
       "label_en": "[Cafe Home] Cafe Hots Tab - Weekly TOP",
       "label_ko": "[카페 홈] 인기글 탭 - 주간 TOP",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "#ct[role=\"main\"] > section > div[class*=\"_tabMenu_\"] >* li[class*=\"_tabItem_\"]:nth-child(2):has(button[role=\"tab\"])"
       ],
@@ -82,9 +81,6 @@
       "order": 50,
       "label_en": "[Cafe Home] Chatting Tab",
       "label_ko": "[카페 홈] 채팅 탭",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "li:has(a[aria-label=\"채팅\"])"
       ],
@@ -97,9 +93,6 @@
       "order": 60,
       "label_en": "[Cafe Home] Flea Market",
       "label_ko": "[카페 홈] 플리마켓",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "a[aria-label=\"N플리마켓\"]",
         "a[data-nlog-area=\"gnb.goto_nflea\"]"
@@ -113,9 +106,6 @@
       "order": 70,
       "label_en": "[Cafe Home] Create Cafe",
       "label_ko": "[카페 홈] 카페 만들기",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "a[aria-label=\"카페 만들기\"]",
         "a[data-nlog-area=\"gnb.create_cafe\"]"
@@ -129,9 +119,6 @@
       "order": 80,
       "label_en": "[Cafe Home] Feed - Neighbor News",
       "label_ko": "[카페 홈] 피드 - 이웃 소식",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "section[data-neighbor-news=\"true\"]"
       ],
@@ -144,9 +131,6 @@
       "order": 90,
       "label_en": "[Cafe Home] Feed - Hot Post",
       "label_ko": "[카페 홈] 피드 - 인기글",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "section[data-testid=\"home-feed-card\"]"
       ],
@@ -159,9 +143,6 @@
       "order": 100,
       "label_en": "[Cafe Home] Feed - Promotion Banner",
       "label_ko": "[카페 홈] 피드 - 프로모션",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "[data-home-fixed-content=\"promotion-banner\"]"
       ],
@@ -174,9 +155,6 @@
       "order": 110,
       "label_en": "[Cafe Home] Feed - Cafe Recommendation",
       "label_ko": "[카페 홈] 피드 - 카페 추천",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "[data-home-fixed-content=\"joinable-cafe\"]"
       ],
@@ -189,9 +167,6 @@
       "order": 120,
       "label_en": "[Cafe Home] Feed - Top Cafe",
       "label_ko": "[카페 홈] 피드 - 주제별 인기 카페",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "[data-home-fixed-content=\"cafe-recommendation\"]"
       ],
@@ -204,9 +179,6 @@
       "order": 130,
       "label_en": "[Cafe] Sticky Notice",
       "label_ko": "[카페] 고정 공지",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         ".NoticeArea"
       ],
@@ -219,9 +191,6 @@
       "order": 140,
       "label_en": "[Common] Cafe App Install Banner",
       "label_ko": "[공통] 카페앱 설치 배너",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "[class*=\"_cafeAppBanner_\"]",
         ".ArticleSectionLoggerCafeAppBanner"
@@ -235,9 +204,6 @@
       "order": 150,
       "label_en": "[Common] Cafe Footer",
       "label_ko": "[공통] 카페 바닥글",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "footer"
       ],
@@ -250,9 +216,6 @@
       "order": 10,
       "label_en": "Naver Base Filter",
       "label_ko": "네이버 기본 필터",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "[aria-label=\"광고\"]",
         ".ArticleSectionLoggerBannerTypeAdvert",
@@ -271,9 +234,6 @@
       "order": 20,
       "label_en": "[Cafe Home] Mobile Banner",
       "label_ko": "[카페 홈] 모바일 배너",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "[id=\"section_home_smart_channel\"]",
         "[class*=\"_advertSlot_\"]",
@@ -290,9 +250,6 @@
       "order": 30,
       "label_en": "[Cafe] Article List - Mobile Banner",
       "label_ko": "[카페] 글 목록 - 모바일 배너",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "[id=\"cafe_main_profit_share\"]",
         "[class*=\"adtype_smart\"]",
@@ -309,9 +266,6 @@
       "order": 40,
       "label_en": "[Cafe] Article List - Ad",
       "label_ko": "[카페] 글 목록 - 광고",
-      "sites": [
-        "naver-cafe"
-      ],
       "selectors": [
         "li.ListItem.adtype_infinity",
         "[id*=\"sc_articles_ad_\"]",
