@@ -204,6 +204,14 @@
       "label_en": "Auto Expand Posts",
       "label_ko": "게시글 자동 펼치기",
       "enabled": true
+    },
+    {
+      "id": "dcinside-list-auto-hide-read-posts",
+      "categoryId": "dcinside-list",
+      "order": 60,
+      "label_en": "Auto-Hide Read Posts",
+      "label_ko": "읽은 게시글 자동 숨기기",
+      "enabled": true
     }
   ]
 }
