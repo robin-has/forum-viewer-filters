@@ -298,7 +298,10 @@
       "order": 10,
       "label_en": "[Common] Footer",
       "label_ko": "[공통] 바닥글",
-      "selectors": [],
+      "selectors": [
+        "footer",
+        ".footer"
+      ],
       "networkRules": [],
       "defaultHidden": true
     },
