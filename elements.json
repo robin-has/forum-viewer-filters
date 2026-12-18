@@ -43,7 +43,7 @@
   ],
   "items": [
     {
-      "id": "000001",
+      "id": "naver-general-000001",
       "categoryId": "naver-general",
       "order": 10,
       "label_en": "[Cafe Home] Neighbor Tab",
@@ -55,7 +55,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000002",
+      "id": "naver-general-000002",
       "categoryId": "naver-general",
       "order": 20,
       "label_en": "[Cafe Home] Neighbor Tab - Write",
@@ -68,10 +68,10 @@
       "defaultHidden": true
     },
     {
-      "id": "000003",
+      "id": "naver-general-000003",
       "categoryId": "naver-general",
       "order": 30,
-      "label_en": "[Cafe Home] Cafe Hots Tab - Live HOT",
+      "label_en": "[Cafe Home] Cafe Hots Tab - Live HOTd",
       "label_ko": "[카페 홈] 인기글 탭 - 실시간 HOT",
       "selectors": [
         "#ct[role=\"main\"] > section > div[class*=\"_tabMenu_\"] >* li[class*=\"_tabItem_\"]:nth-child(1):has(button[role=\"tab\"])"
@@ -80,7 +80,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000004",
+      "id": "naver-general-000004",
       "categoryId": "naver-general",
       "order": 40,
       "label_en": "[Cafe Home] Cafe Hots Tab - Weekly TOP",
@@ -92,7 +92,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000005",
+      "id": "naver-general-000005",
       "categoryId": "naver-general",
       "order": 50,
       "label_en": "[Cafe Home] Chatting Tab",
@@ -104,7 +104,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000006",
+      "id": "naver-general-000006",
       "categoryId": "naver-general",
       "order": 60,
       "label_en": "[Cafe Home] Flea Market",
@@ -117,7 +117,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000007",
+      "id": "naver-general-000007",
       "categoryId": "naver-general",
       "order": 70,
       "label_en": "[Cafe Home] Create Cafe",
@@ -130,7 +130,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000008",
+      "id": "naver-general-000008",
       "categoryId": "naver-general",
       "order": 80,
       "label_en": "[Cafe Home] Feed - Neighbor News",
@@ -142,7 +142,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000009",
+      "id": "naver-general-000009",
       "categoryId": "naver-general",
       "order": 90,
       "label_en": "[Cafe Home] Feed - Hot Post",
@@ -154,7 +154,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000010",
+      "id": "naver-general-000010",
       "categoryId": "naver-general",
       "order": 100,
       "label_en": "[Cafe Home] Feed - Promotion Banner",
@@ -166,7 +166,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000011",
+      "id": "naver-general-000011",
       "categoryId": "naver-general",
       "order": 110,
       "label_en": "[Cafe Home] Feed - Cafe Recommendation",
@@ -178,7 +178,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000012",
+      "id": "naver-general-000012",
       "categoryId": "naver-general",
       "order": 120,
       "label_en": "[Cafe Home] Feed - Top Cafe",
@@ -190,7 +190,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000013",
+      "id": "naver-general-000013",
       "categoryId": "naver-general",
       "order": 130,
       "label_en": "[Cafe] Sticky Notice",
@@ -202,7 +202,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000014",
+      "id": "naver-general-000014",
       "categoryId": "naver-general",
       "order": 140,
       "label_en": "[Common] Cafe App Install Banner",
@@ -215,7 +215,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000015",
+      "id": "naver-general-000015",
       "categoryId": "naver-general",
       "order": 150,
       "label_en": "[Common] Cafe Footer",
@@ -227,7 +227,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000016",
+      "id": "naver-ad-000016",
       "categoryId": "naver-ad",
       "order": 10,
       "label_en": "Naver Base Filter",
@@ -245,7 +245,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000017",
+      "id": "naver-ad-000017",
       "categoryId": "naver-ad",
       "order": 20,
       "label_en": "[Cafe Home] Mobile Banner",
@@ -261,7 +261,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000018",
+      "id": "naver-ad-000018",
       "categoryId": "naver-ad",
       "order": 30,
       "label_en": "[Cafe] Article List - Mobile Banner",
@@ -277,7 +277,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000019",
+      "id": "naver-ad-000019",
       "categoryId": "naver-ad",
       "order": 40,
       "label_en": "[Cafe] Article List - Ad",
@@ -293,7 +293,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000027",
+      "id": "dcinside-general-000027",
       "categoryId": "dcinside-general",
       "order": 10,
       "label_en": "[Common] Daum Search",
@@ -305,7 +305,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000020",
+      "id": "dcinside-general-000020",
       "categoryId": "dcinside-general",
       "order": 20,
       "label_en": "[Common] Footer",
@@ -318,7 +318,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000021",
+      "id": "dcinside-general-000021",
       "categoryId": "dcinside-general",
       "order": 30,
       "label_en": "[ToolTip] AI Vote",
@@ -330,7 +330,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000022",
+      "id": "dcinside-ad-000022",
       "categoryId": "dcinside-ad",
       "order": 10,
       "label_en": "[Gallery] Top Mobile Ad",
@@ -343,7 +343,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000023",
+      "id": "dcinside-ad-000023",
       "categoryId": "dcinside-ad",
       "order": 20,
       "label_en": "[Gallery] Notice - Survey",
@@ -355,7 +355,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000024",
+      "id": "dcinside-ad-000024",
       "categoryId": "dcinside-ad",
       "order": 30,
       "label_en": "[Gallery] Notice - Ad",
@@ -367,7 +367,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000025",
+      "id": "dcinside-ad-000025",
       "categoryId": "dcinside-ad",
       "order": 40,
       "label_en": "[Gallery] List - Ad",
@@ -379,7 +379,7 @@
       "defaultHidden": true
     },
     {
-      "id": "000026",
+      "id": "dcinside-ad-000026",
       "categoryId": "dcinside-ad",
       "order": 50,
       "label_en": "[Post] Body - Top Ad",
