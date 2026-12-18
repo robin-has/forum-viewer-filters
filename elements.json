@@ -285,14 +285,38 @@
       "defaultHidden": true
     },
     {
-      "id": "gallery-top-ad",
+      "id": "gallery-top-mobile-ad",
       "categoryId": "ad-dcinside",
       "order": 10,
-      "label_en": "[Gallery] Top Ad",
-      "label_ko": "[갤러리] 상단 광고",
+      "label_en": "[Gallery] Top Mobile Ad",
+      "label_ko": "[갤러리] 상단 모바일 광고",
       "selectors": [
         "section.grid.clkhigh",
         ".adv-group.pwlink"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "gallery-notice-survey",
+      "categoryId": "ad-dcinside",
+      "order": 20,
+      "label_en": "[Gallery] Notice - Survey",
+      "label_ko": "[갤러리] 공지 - 설문",
+      "selectors": [
+        "ul#notice_list > li.survey"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "gallery-notice-ad",
+      "categoryId": "ad-dcinside",
+      "order": 30,
+      "label_en": "[Gallery] Notice - Ad",
+      "label_ko": "[갤러리] 공지 - 광고",
+      "selectors": [
+        "ul#notice_list > li:has(.detail-top-lnk)"
       ],
       "networkRules": [],
       "defaultHidden": true
