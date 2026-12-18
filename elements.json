@@ -17,12 +17,20 @@
       "order": 10
     },
     {
-      "id": "ad",
+      "id": "ad-naver",
       "siteId": "naver-cafe",
       "division": "ad",
-      "label_en": "광고 숨기기",
-      "label_ko": "",
+      "label_en": "Hide Ad",
+      "label_ko": "광고 숨기기",
       "order": 20
+    },
+    {
+      "id": "ad-dcinside",
+      "siteId": "dcinside",
+      "division": "ad",
+      "label_en": "Hide Ad",
+      "label_ko": "광고 숨기기",
+      "order": 10
     }
   ],
   "items": [
@@ -212,7 +220,7 @@
     },
     {
       "id": "naver-base-filter",
-      "categoryId": "ad",
+      "categoryId": "ad-naver",
       "order": 10,
       "label_en": "Naver Base Filter",
       "label_ko": "네이버 기본 필터",
@@ -230,7 +238,7 @@
     },
     {
       "id": "cafe-home-mobile-banner",
-      "categoryId": "ad",
+      "categoryId": "ad-naver",
       "order": 20,
       "label_en": "[Cafe Home] Mobile Banner",
       "label_ko": "[카페 홈] 모바일 배너",
@@ -246,7 +254,7 @@
     },
     {
       "id": "cafe-article-list-mobile-banner",
-      "categoryId": "ad",
+      "categoryId": "ad-naver",
       "order": 30,
       "label_en": "[Cafe] Article List - Mobile Banner",
       "label_ko": "[카페] 글 목록 - 모바일 배너",
@@ -262,7 +270,7 @@
     },
     {
       "id": "cafe-carticle-list-ad",
-      "categoryId": "ad",
+      "categoryId": "ad-naver",
       "order": 40,
       "label_en": "[Cafe] Article List - Ad",
       "label_ko": "[카페] 글 목록 - 광고",
@@ -272,6 +280,19 @@
         "[data-ad-id]",
         ".ad_div",
         ".is_feed_ad"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "gallery-top-ad",
+      "categoryId": "ad-dcinside",
+      "order": 10,
+      "label_en": "[Gallery] Top Ad",
+      "label_ko": "[갤러리] 상단 광고",
+      "selectors": [
+        "section.grid.clkhigh",
+        ".adv-group.pwlink"
       ],
       "networkRules": [],
       "defaultHidden": true
