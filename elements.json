@@ -293,9 +293,21 @@
       "defaultHidden": true
     },
     {
-      "id": "000020",
+      "id": "000027",
       "categoryId": "dcinside-general",
       "order": 10,
+      "label_en": "[Common] Daum Search",
+      "label_ko": "[공통] 다음 검색",
+      "selectors": [
+        "section.grid:has(.outside-search-box)"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "000020",
+      "categoryId": "dcinside-general",
+      "order": 20,
       "label_en": "[Common] Footer",
       "label_ko": "[공통] 바닥글",
       "selectors": [
@@ -308,7 +320,7 @@
     {
       "id": "000021",
       "categoryId": "dcinside-general",
-      "order": 20,
+      "order": 30,
       "label_en": "[ToolTip] AI Vote",
       "label_ko": "[툴팁] AI 투표 알림",
       "selectors": [
