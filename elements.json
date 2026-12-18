@@ -9,7 +9,7 @@
   ],
   "categories": [
     {
-      "id": "general-naver",
+      "id": "naver-general",
       "siteId": "naver-cafe",
       "division": "general",
       "label_en": "Simple View",
@@ -17,7 +17,7 @@
       "order": 10
     },
     {
-      "id": "ad-naver",
+      "id": "naver-ad",
       "siteId": "naver-cafe",
       "division": "ad",
       "label_en": "Hide Ad",
@@ -25,7 +25,7 @@
       "order": 20
     },
     {
-      "id": "general-dcinside",
+      "id": "dcinside-general",
       "siteId": "dcinside",
       "division": "general",
       "label_en": "Simple View",
@@ -33,7 +33,7 @@
       "order": 10
     },
     {
-      "id": "ad-dcinside",
+      "id": "dcinside-ad",
       "siteId": "dcinside",
       "division": "ad",
       "label_en": "Hide Ad",
@@ -43,8 +43,8 @@
   ],
   "items": [
     {
-      "id": "cafe-home-tab-neighbor",
-      "categoryId": "general-naver",
+      "id": "000001",
+      "categoryId": "naver-general",
       "order": 10,
       "label_en": "[Cafe Home] Neighbor Tab",
       "label_ko": "[카페 홈] 이웃 탭",
@@ -55,8 +55,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-home-tab-neighbor-write",
-      "categoryId": "general-naver",
+      "id": "000002",
+      "categoryId": "naver-general",
       "order": 20,
       "label_en": "[Cafe Home] Neighbor Tab - Write",
       "label_ko": "[카페 홈] 이웃 탭 - 글쓰기",
@@ -68,8 +68,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-home-tab-cafe-hots-live",
-      "categoryId": "general-naver",
+      "id": "000003",
+      "categoryId": "naver-general",
       "order": 30,
       "label_en": "[Cafe Home] Cafe Hots Tab - Live HOT",
       "label_ko": "[카페 홈] 인기글 탭 - 실시간 HOT",
@@ -80,8 +80,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-home-tab-cafe-hots-weekly",
-      "categoryId": "general-naver",
+      "id": "000004",
+      "categoryId": "naver-general",
       "order": 40,
       "label_en": "[Cafe Home] Cafe Hots Tab - Weekly TOP",
       "label_ko": "[카페 홈] 인기글 탭 - 주간 TOP",
@@ -92,8 +92,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-home-tab-chatting",
-      "categoryId": "general-naver",
+      "id": "000005",
+      "categoryId": "naver-general",
       "order": 50,
       "label_en": "[Cafe Home] Chatting Tab",
       "label_ko": "[카페 홈] 채팅 탭",
@@ -104,8 +104,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-home-flea",
-      "categoryId": "general-naver",
+      "id": "000006",
+      "categoryId": "naver-general",
       "order": 60,
       "label_en": "[Cafe Home] Flea Market",
       "label_ko": "[카페 홈] 플리마켓",
@@ -117,8 +117,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-home-create-cafe",
-      "categoryId": "general-naver",
+      "id": "000007",
+      "categoryId": "naver-general",
       "order": 70,
       "label_en": "[Cafe Home] Create Cafe",
       "label_ko": "[카페 홈] 카페 만들기",
@@ -130,8 +130,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-home-neighbor-news",
-      "categoryId": "general-naver",
+      "id": "000008",
+      "categoryId": "naver-general",
       "order": 80,
       "label_en": "[Cafe Home] Feed - Neighbor News",
       "label_ko": "[카페 홈] 피드 - 이웃 소식",
@@ -142,8 +142,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-home-feed-hot",
-      "categoryId": "general-naver",
+      "id": "000009",
+      "categoryId": "naver-general",
       "order": 90,
       "label_en": "[Cafe Home] Feed - Hot Post",
       "label_ko": "[카페 홈] 피드 - 인기글",
@@ -154,8 +154,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-home-feed-promotion-banner",
-      "categoryId": "general-naver",
+      "id": "000010",
+      "categoryId": "naver-general",
       "order": 100,
       "label_en": "[Cafe Home] Feed - Promotion Banner",
       "label_ko": "[카페 홈] 피드 - 프로모션",
@@ -166,8 +166,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-home-feed-joinable-cafe",
-      "categoryId": "general-naver",
+      "id": "000011",
+      "categoryId": "naver-general",
       "order": 110,
       "label_en": "[Cafe Home] Feed - Cafe Recommendation",
       "label_ko": "[카페 홈] 피드 - 카페 추천",
@@ -178,8 +178,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-home-feed-cafe-recommendation",
-      "categoryId": "general-naver",
+      "id": "000012",
+      "categoryId": "naver-general",
       "order": 120,
       "label_en": "[Cafe Home] Feed - Top Cafe",
       "label_ko": "[카페 홈] 피드 - 주제별 인기 카페",
@@ -190,8 +190,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-sticky-notice",
-      "categoryId": "general-naver",
+      "id": "000013",
+      "categoryId": "naver-general",
       "order": 130,
       "label_en": "[Cafe] Sticky Notice",
       "label_ko": "[카페] 고정 공지",
@@ -202,8 +202,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-app-banner",
-      "categoryId": "general-naver",
+      "id": "000014",
+      "categoryId": "naver-general",
       "order": 140,
       "label_en": "[Common] Cafe App Install Banner",
       "label_ko": "[공통] 카페앱 설치 배너",
@@ -215,8 +215,8 @@
       "defaultHidden": true
     },
     {
-      "id": "naver-common-cafe-footer",
-      "categoryId": "general-naver",
+      "id": "000015",
+      "categoryId": "naver-general",
       "order": 150,
       "label_en": "[Common] Cafe Footer",
       "label_ko": "[공통] 카페 바닥글",
@@ -227,8 +227,8 @@
       "defaultHidden": true
     },
     {
-      "id": "naver-base-filter",
-      "categoryId": "ad-naver",
+      "id": "000016",
+      "categoryId": "naver-ad",
       "order": 10,
       "label_en": "Naver Base Filter",
       "label_ko": "네이버 기본 필터",
@@ -245,8 +245,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-home-mobile-banner",
-      "categoryId": "ad-naver",
+      "id": "000017",
+      "categoryId": "naver-ad",
       "order": 20,
       "label_en": "[Cafe Home] Mobile Banner",
       "label_ko": "[카페 홈] 모바일 배너",
@@ -261,8 +261,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-article-list-mobile-banner",
-      "categoryId": "ad-naver",
+      "id": "000018",
+      "categoryId": "naver-ad",
       "order": 30,
       "label_en": "[Cafe] Article List - Mobile Banner",
       "label_ko": "[카페] 글 목록 - 모바일 배너",
@@ -277,8 +277,8 @@
       "defaultHidden": true
     },
     {
-      "id": "cafe-carticle-list-ad",
-      "categoryId": "ad-naver",
+      "id": "000019",
+      "categoryId": "naver-ad",
       "order": 40,
       "label_en": "[Cafe] Article List - Ad",
       "label_ko": "[카페] 글 목록 - 광고",
@@ -293,9 +293,19 @@
       "defaultHidden": true
     },
     {
-      "id": "tip-aivote",
-      "categoryId": "general-dcinside",
+      "id": "000020",
+      "categoryId": "dcinside-general",
       "order": 10,
+      "label_en": "[Common] Footer",
+      "label_ko": "[공통] 바닥글",
+      "selectors": [],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "000021",
+      "categoryId": "dcinside-general",
+      "order": 20,
       "label_en": "[ToolTip] AI Vote",
       "label_ko": "[툴팁] AI 투표 알림",
       "selectors": [
@@ -305,8 +315,8 @@
       "defaultHidden": true
     },
     {
-      "id": "gallery-top-mobile-ad",
-      "categoryId": "ad-dcinside",
+      "id": "000022",
+      "categoryId": "dcinside-ad",
       "order": 10,
       "label_en": "[Gallery] Top Mobile Ad",
       "label_ko": "[갤러리] 상단 모바일 광고",
@@ -318,8 +328,8 @@
       "defaultHidden": true
     },
     {
-      "id": "gallery-notice-survey",
-      "categoryId": "ad-dcinside",
+      "id": "000023",
+      "categoryId": "dcinside-ad",
       "order": 20,
       "label_en": "[Gallery] Notice - Survey",
       "label_ko": "[갤러리] 공지 - 설문",
@@ -330,8 +340,8 @@
       "defaultHidden": true
     },
     {
-      "id": "gallery-notice-ad",
-      "categoryId": "ad-dcinside",
+      "id": "000024",
+      "categoryId": "dcinside-ad",
       "order": 30,
       "label_en": "[Gallery] Notice - Ad",
       "label_ko": "[갤러리] 공지 - 광고",
@@ -342,8 +352,8 @@
       "defaultHidden": true
     },
     {
-      "id": "gallery-list-ad",
-      "categoryId": "ad-dcinside",
+      "id": "000025",
+      "categoryId": "dcinside-ad",
       "order": 40,
       "label_en": "[Gallery] List - Ad",
       "label_ko": "[갤러리] 목록 - 광고",
@@ -354,8 +364,8 @@
       "defaultHidden": true
     },
     {
-      "id": "post-body-top-ad",
-      "categoryId": "ad-dcinside",
+      "id": "000026",
+      "categoryId": "dcinside-ad",
       "order": 50,
       "label_en": "[Post] Body - Top Ad",
       "label_ko": "[게시글] 본문 - 상단 광고",
