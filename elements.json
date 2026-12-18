@@ -9,7 +9,7 @@
   ],
   "categories": [
     {
-      "id": "general",
+      "id": "general-naver",
       "siteId": "naver-cafe",
       "division": "general",
       "label_en": "Simple View",
@@ -25,6 +25,14 @@
       "order": 20
     },
     {
+      "id": "general-dcinside",
+      "siteId": "dcinside",
+      "division": "general",
+      "label_en": "Simple View",
+      "label_ko": "간편하게 보기",
+      "order": 10
+    },
+    {
       "id": "ad-dcinside",
       "siteId": "dcinside",
       "division": "ad",
@@ -36,7 +44,7 @@
   "items": [
     {
       "id": "cafe-home-tab-neighbor",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 10,
       "label_en": "[Cafe Home] Neighbor Tab",
       "label_ko": "[카페 홈] 이웃 탭",
@@ -48,7 +56,7 @@
     },
     {
       "id": "cafe-home-tab-neighbor-write",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 20,
       "label_en": "[Cafe Home] Neighbor Tab - Write",
       "label_ko": "[카페 홈] 이웃 탭 - 글쓰기",
@@ -61,7 +69,7 @@
     },
     {
       "id": "cafe-home-tab-cafe-hots-live",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 30,
       "label_en": "[Cafe Home] Cafe Hots Tab - Live HOT",
       "label_ko": "[카페 홈] 인기글 탭 - 실시간 HOT",
@@ -73,7 +81,7 @@
     },
     {
       "id": "cafe-home-tab-cafe-hots-weekly",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 40,
       "label_en": "[Cafe Home] Cafe Hots Tab - Weekly TOP",
       "label_ko": "[카페 홈] 인기글 탭 - 주간 TOP",
@@ -85,7 +93,7 @@
     },
     {
       "id": "cafe-home-tab-chatting",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 50,
       "label_en": "[Cafe Home] Chatting Tab",
       "label_ko": "[카페 홈] 채팅 탭",
@@ -97,7 +105,7 @@
     },
     {
       "id": "cafe-home-flea",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 60,
       "label_en": "[Cafe Home] Flea Market",
       "label_ko": "[카페 홈] 플리마켓",
@@ -110,7 +118,7 @@
     },
     {
       "id": "cafe-home-create-cafe",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 70,
       "label_en": "[Cafe Home] Create Cafe",
       "label_ko": "[카페 홈] 카페 만들기",
@@ -123,7 +131,7 @@
     },
     {
       "id": "cafe-home-neighbor-news",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 80,
       "label_en": "[Cafe Home] Feed - Neighbor News",
       "label_ko": "[카페 홈] 피드 - 이웃 소식",
@@ -135,7 +143,7 @@
     },
     {
       "id": "cafe-home-feed-hot",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 90,
       "label_en": "[Cafe Home] Feed - Hot Post",
       "label_ko": "[카페 홈] 피드 - 인기글",
@@ -147,7 +155,7 @@
     },
     {
       "id": "cafe-home-feed-promotion-banner",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 100,
       "label_en": "[Cafe Home] Feed - Promotion Banner",
       "label_ko": "[카페 홈] 피드 - 프로모션",
@@ -159,7 +167,7 @@
     },
     {
       "id": "cafe-home-feed-joinable-cafe",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 110,
       "label_en": "[Cafe Home] Feed - Cafe Recommendation",
       "label_ko": "[카페 홈] 피드 - 카페 추천",
@@ -171,7 +179,7 @@
     },
     {
       "id": "cafe-home-feed-cafe-recommendation",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 120,
       "label_en": "[Cafe Home] Feed - Top Cafe",
       "label_ko": "[카페 홈] 피드 - 주제별 인기 카페",
@@ -183,7 +191,7 @@
     },
     {
       "id": "cafe-sticky-notice",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 130,
       "label_en": "[Cafe] Sticky Notice",
       "label_ko": "[카페] 고정 공지",
@@ -195,7 +203,7 @@
     },
     {
       "id": "cafe-app-banner",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 140,
       "label_en": "[Common] Cafe App Install Banner",
       "label_ko": "[공통] 카페앱 설치 배너",
@@ -208,7 +216,7 @@
     },
     {
       "id": "naver-common-cafe-footer",
-      "categoryId": "general",
+      "categoryId": "general-naver",
       "order": 150,
       "label_en": "[Common] Cafe Footer",
       "label_ko": "[공통] 카페 바닥글",
@@ -280,6 +288,18 @@
         "[data-ad-id]",
         ".ad_div",
         ".is_feed_ad"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
+    },
+    {
+      "id": "tip-aivote",
+      "categoryId": "general-dcinside",
+      "order": 10,
+      "label_en": "[ToolTip] AI Vote",
+      "label_ko": "[툴팁] AI 투표 알림",
+      "selectors": [
+        ".aivote-tip"
       ],
       "networkRules": [],
       "defaultHidden": true
