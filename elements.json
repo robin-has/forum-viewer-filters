@@ -332,6 +332,18 @@
       ],
       "networkRules": [],
       "defaultHidden": true
+    },
+    {
+      "id": "post-body-top-ad",
+      "categoryId": "ad-dcinside",
+      "order": 50,
+      "label_en": "[Post] Body - Top Ad",
+      "label_ko": "[게시글] 본문 - 상단 광고",
+      "selectors": [
+        ".adv-groupno"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
     }
   ]
 }
