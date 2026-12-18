@@ -320,6 +320,18 @@
       ],
       "networkRules": [],
       "defaultHidden": true
+    },
+    {
+      "id": "gallery-list-ad",
+      "categoryId": "ad-dcinside",
+      "order": 40,
+      "label_en": "[Gallery] List - Ad",
+      "label_ko": "[갤러리] 목록 - 광고",
+      "selectors": [
+        ".adv-inner"
+      ],
+      "networkRules": [],
+      "defaultHidden": true
     }
   ]
 }
