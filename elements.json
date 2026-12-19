@@ -71,7 +71,7 @@
       "id": "naver-general-000003",
       "categoryId": "naver-general",
       "order": 30,
-      "label_en": "[Cafe Home] Cafe Hots Tab - Live HOTd",
+      "label_en": "[Cafe Home] Cafe Hots Tab - Live HOT",
       "label_ko": "[카페 홈] 인기글 탭 - 실시간 HOT",
       "selectors": [
         "#ct[role=\"main\"] > section > div[class*=\"_tabMenu_\"] >* li[class*=\"_tabItem_\"]:nth-child(1):has(button[role=\"tab\"])"
