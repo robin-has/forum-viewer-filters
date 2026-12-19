@@ -330,9 +330,26 @@
       "defaultHidden": true
     },
     {
-      "id": "dcinside-ad-000022",
+      "id": "dcinside-ad-000028",
       "categoryId": "dcinside-ad",
       "order": 10,
+      "label_en": "DCinside Base Filter",
+      "label_ko": "디씨 기본 필터",
+      "selectors": [],
+      "networkRules": [
+        "||nstatic.dcinside.com/ad/",
+        "||addc.dcinside.com^",
+        "||m.dcinside.com/ads/",
+        "||m.dcinside.com/ajax/naverad",
+        "||ssl.pstatic.net/adimg3.search/adpost/",
+        "||t1.kakaocdn.net/kas/"
+      ],
+      "defaultHidden": true
+    },
+    {
+      "id": "dcinside-ad-000022",
+      "categoryId": "dcinside-ad",
+      "order": 20,
       "label_en": "[Gallery] Top Mobile Ad",
       "label_ko": "[갤러리] 상단 모바일 광고",
       "selectors": [
@@ -345,7 +362,7 @@
     {
       "id": "dcinside-ad-000023",
       "categoryId": "dcinside-ad",
-      "order": 20,
+      "order": 30,
       "label_en": "[Gallery] Notice - Survey",
       "label_ko": "[갤러리] 공지 - 설문",
       "selectors": [
@@ -357,7 +374,7 @@
     {
       "id": "dcinside-ad-000024",
       "categoryId": "dcinside-ad",
-      "order": 30,
+      "order": 40,
       "label_en": "[Gallery] Notice - Ad",
       "label_ko": "[갤러리] 공지 - 광고",
       "selectors": [
@@ -369,9 +386,9 @@
     {
       "id": "dcinside-ad-000025",
       "categoryId": "dcinside-ad",
-      "order": 40,
+      "order": 50,
       "label_en": "[Gallery] List - Ad",
-      "label_ko": "[갤러리] 목록 - 광고",
+      "label_ko": "[갤러리] 글목록 - 광고",
       "selectors": [
         ".adv-inner"
       ],
@@ -381,7 +398,7 @@
     {
       "id": "dcinside-ad-000026",
       "categoryId": "dcinside-ad",
-      "order": 50,
+      "order": 60,
       "label_en": "[Post] Body - Top Ad",
       "label_ko": "[게시글] 본문 - 상단 광고",
       "selectors": [
